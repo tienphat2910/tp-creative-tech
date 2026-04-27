@@ -1,0 +1,102 @@
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ==============================
+# Build / Output
+# ==============================
+.next/
+out/
+dist/
+build/
+.vercel/
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env*.local
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# OS / System files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ==============================
+# Cache / Temp
+# ==============================
+.cache/
+.tmp/
+.temp/
+coverage/
+.nyc_output/
+
+# ==============================
+# Next.js specific
+# ==============================
+.next/cache/
+.next/static/
+.next/server/
+
+# ==============================
+# Node specific
+# ==============================
+*.pid
+*.seed
+*.pid.lock
+
+# ==============================
+# Database / uploads (tuỳ project)
+# ==============================
+uploads/
+public/uploads/
+*.sqlite
+*.db
+
+# ==============================
+# Misc
+# ==============================
+.env.example
+*.tgz
+*.tar.gz
+*.zip
+
+# ==============================
+# Optional (uncomment nếu cần)
+# ==============================
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
